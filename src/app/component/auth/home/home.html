@@ -1,4 +1,4 @@
-
+@if (loading()) {
     <div class="container mx-auto">
        <div class="flex flex-col justify-center items-center mx-auto pt-10">
           <svg aria-hidden="true" class="w-8 h-8 text-gray-200 animate-spin fill-blue-600" viewBox="0 0 100 101" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -8,13 +8,13 @@
           <div class="mt-4">Authenticating...</div>
        </div>
     </div>
- 
-
-       <section class="container mx-auto">
+ } @else {
+   @if (!loading()) {
+      <section class="container mx-auto">
           <div class="flex align-center justify-between gap-y-40 mt-20 mb-10">
              <div class="place-self-center">
                 <h1 class="text-4xl font-extrabold mb-4 xl:text-6xl">
-                  MomorSolaris5 Support
+                  MomorSolaris8 Support
                 </h1>
                 <h2 class="text-xl font-extrabold mb-4 xl:text-3xl">Ticket Management System of the Future.</h2>
                 <p class="text-gray-500 font-light md:text-lg lg:text-xl">
@@ -165,6 +165,7 @@
              </footer>
           </div>
        </div>
-    
+ }
+}   
  
  

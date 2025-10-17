@@ -12,7 +12,7 @@ export const AUTH_ROUTES: Routes = [
         children: [
             {
                 path: '',
-                loadComponent: () => import('./home/home').then(c => c.Home)
+                loadComponent: () => import('./home/home').then(c => c.HomeComponent)
             },
             {
                 path: 'register',
